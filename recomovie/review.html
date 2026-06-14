@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>리뷰 게시판 - RecoMovie</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo"><h1><i class="fa-solid fa-clapperboard"></i> RecoMovie</h1></div>
+  <div class="search">
+    <input type="text" placeholder="영화 제목을 검색해보세요">
+    <button onclick="doSearch()">검색</button>
+  </div>
+  <div class="header-right">
+    <button class="dark-toggle" onclick="darkMode()"><i class="fa-solid fa-moon"></i> 다크</button>
+    <div class="user-menu">
+      <a href="login.html">로그인</a>
+      <a href="signup.html">회원가입</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">홈</a></li>
+    <li><a href="intro.html">사이트 소개</a></li>
+    <li><a href="ranking.html">영화 랭킹</a></li>
+    <li><a href="ott.html">OTT 추천</a></li>
+    <li><a href="review.html">리뷰 게시판</a></li>
+    <li><a href="login.html">로그인</a></li>
+  </ul>
+</nav>
+
+<div class="review-wrap">
+
+  <!-- 리뷰 작성 폼 -->
+  <div class="review-write">
+    <h2><i class="fa-solid fa-pen"></i> 리뷰 작성</h2>
+
+    <label style="display:block;font-size:0.88rem;font-weight:600;color:#444;margin-bottom:5px;">영화 선택</label>
+    <select id="reviewMovie">
+      <option value="">영화를 선택해주세요</option>
+      <option>군체</option>
+      <option>마이클</option>
+      <option>백룸</option>
+      <option>와일드 씽</option>
+      <option>만달로리안과 그로구</option>
+      <option>이상한 과자 가게 전천당</option>
+    </select>
+
+    <label style="display:block;font-size:0.88rem;font-weight:600;color:#444;margin-bottom:5px;">별점 선택</label>
+    <div class="star-select">
+      <span><i class="fa-solid fa-star"></i></span>
+      <span><i class="fa-solid fa-star"></i></span>
+      <span><i class="fa-solid fa-star"></i></span>
+      <span><i class="fa-solid fa-star"></i></span>
+      <span><i class="fa-solid fa-star"></i></span>
+    </div>
+
+    <label style="display:block;font-size:0.88rem;font-weight:600;color:#444;margin-bottom:5px;">한줄평</label>
+    <textarea id="reviewText" placeholder="영화에 대한 솔직한 리뷰를 남겨주세요 (5자 이상)"></textarea>
+
+    <button onclick="submitReview()">리뷰 등록</button>
+  </div>
+
+  <!-- 리뷰 목록 -->
+  <div class="review-list">
+    <h2><i class="fa-solid fa-list"></i> 전체 리뷰</h2>
+    <div id="reviewContainer">
+      <p class="no-review">아직 등록된 리뷰가 없습니다. 첫 번째 리뷰를 작성해보세요!</p>
+    </div>
+  </div>
+
+</div>
+
+<button class="top-btn" onclick="topFunction()">TOP</button>
+
+<footer>
+  <p><a href="intro.html">사이트 소개</a> | <a href="#">고객센터</a> | <a href="#">이용약관</a></p>
+  <p style="margin-top:6px;">© 2025 RecoMovie. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OTT 추천 - RecoMovie</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="logo"><h1><i class="fa-solid fa-clapperboard"></i> RecoMovie</h1></div>
+  <div class="search">
+    <input type="text" placeholder="영화 제목을 검색해보세요">
+    <button onclick="doSearch()">검색</button>
+  </div>
+  <div class="header-right">
+    <button class="dark-toggle" onclick="darkMode()"><i class="fa-solid fa-moon"></i> 다크</button>
+    <div class="user-menu">
+      <a href="login.html">로그인</a>
+      <a href="signup.html">회원가입</a>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html">홈</a></li>
+    <li><a href="intro.html">사이트 소개</a></li>
+    <li><a href="ranking.html">영화 랭킹</a></li>
+    <li><a href="ott.html">OTT 추천</a></li>
+    <li><a href="review.html">리뷰 게시판</a></li>
+    <li><a href="login.html">로그인</a></li>
+  </ul>
+</nav>
+
+<div class="intro-box">
+  <h1><i class="fa-solid fa-tv"></i> OTT 추천 작품</h1>
+  <p style="color:#555;margin-bottom:24px;font-size:0.92rem;">각 플랫폼별 현재 인기 작품을 정리했습니다.</p>
+
+  <div class="ott-grid">
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#e50914"></i> 넷플릭스</h2>
+      <p>길복순</p>
+      <p>승리호</p>
+      <p>오징어 게임 시즌2</p>
+      <p>더 글로리</p>
+    </div>
+
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#113ccf"></i> 디즈니+</h2>
+      <p>어벤져스: 엔드게임</p>
+      <p>로키 시즌2</p>
+      <p>만달로리안과 그로구</p>
+      <p>블랙 팬서</p>
+    </div>
+
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#ff0558"></i> 왓챠</h2>
+      <p>박화영</p>
+      <p>비밀의 숲</p>
+      <p>나의 아저씨</p>
+      <p>무빙</p>
+    </div>
+
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#00b4d8"></i> 웨이브</h2>
+      <p>낭만닥터 김사부</p>
+      <p>이상한 변호사 우영우</p>
+      <p>슈룹</p>
+      <p>마이 데몬</p>
+    </div>
+
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#ff153c"></i> 티빙</h2>
+      <p>환혼</p>
+      <p>술꾼 도시 여자들</p>
+      <p>마스크걸</p>
+      <p>일타 스캔들</p>
+    </div>
+
+    <div class="ott-card">
+      <h2><i class="fa-solid fa-circle" style="color:#444"></i> 시즌</h2>
+      <p>사내 맞선</p>
+      <p>멩셔너블</p>
+      <p>경이로운 소문</p>
+      <p>반의반</p>
+    </div>
+  </div>
+</div>
+
+<button class="top-btn" onclick="topFunction()">TOP</button>
+
+<footer>
+  <p><a href="intro.html">사이트 소개</a> | <a href="#">고객센터</a> | <a href="#">이용약관</a></p>
+  <p style="margin-top:6px;">© 2025 RecoMovie. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
